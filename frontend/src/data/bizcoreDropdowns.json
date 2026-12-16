@@ -1,0 +1,403 @@
+{
+  "COUNTRY": [
+    { "label": "India", "value": "India", "code": "india" },
+    { "label": "United States", "value": "United States", "code": "united_states" },
+    { "label": "United Kingdom", "value": "United Kingdom", "code": "united_kingdom" },
+    { "label": "United Arab Emirates", "value": "United Arab Emirates", "code": "united_arab_emirates" },
+    { "label": "Singapore", "value": "Singapore", "code": "singapore" },
+    { "label": "Canada", "value": "Canada", "code": "canada" },
+    { "label": "Australia", "value": "Australia", "code": "australia" },
+    { "label": "Germany", "value": "Germany", "code": "germany" },
+    { "label": "France", "value": "France", "code": "france" },
+    { "label": "Saudi Arabia", "value": "Saudi Arabia", "code": "saudi_arabia" },
+    { "label": "Japan", "value": "Japan", "code": "japan" },
+    { "label": "Netherlands", "value": "Netherlands", "code": "netherlands" },
+    { "label": "Switzerland", "value": "Switzerland", "code": "switzerland" },
+    { "label": "Malaysia", "value": "Malaysia", "code": "malaysia" },
+    { "label": "Indonesia", "value": "Indonesia", "code": "indonesia" }
+  ],
+  "STATES_BY_COUNTRY": {
+    "india": [
+      "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh",
+      "Delhi", "Goa", "Gujarat", "Haryana", "Himachal Pradesh",
+      "Jammu & Kashmir", "Jharkhand", "Karnataka", "Kerala", "Ladakh",
+      "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya", "Mizoram",
+      "Nagaland", "Odisha", "Puducherry", "Punjab", "Rajasthan",
+      "Sikkim", "Tamil Nadu", "Telangana", "Tripura", "Uttar Pradesh",
+      "Uttarakhand", "West Bengal", "Chandigarh"
+    ],
+    "united_states": [
+      "Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado",
+      "Connecticut", "Delaware", "Florida", "Georgia", "Hawaii", "Idaho",
+      "Illinois", "Indiana", "Iowa", "Kansas", "Kentucky", "Louisiana",
+      "Maine", "Maryland", "Massachusetts", "Michigan", "Minnesota",
+      "Mississippi", "Missouri", "Montana", "Nebraska", "Nevada",
+      "New Hampshire", "New Jersey", "New Mexico", "New York",
+      "North Carolina", "North Dakota", "Ohio", "Oklahoma", "Oregon",
+      "Pennsylvania", "Rhode Island", "South Carolina", "South Dakota",
+      "Tennessee", "Texas", "Utah", "Vermont", "Virginia", "Washington",
+      "West Virginia", "Wisconsin", "Wyoming"
+    ],
+    "united_kingdom": [
+      "England", "Scotland", "Wales", "Northern Ireland", "Greater London"
+    ],
+    "united_arab_emirates": [
+      "Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah", "Fujairah", "Umm Al Quwain"
+    ],
+    "singapore": [
+      "Central Region", "East Region", "North Region", "North-East Region", "West Region"
+    ],
+    "canada": [
+      "Ontario", "Quebec", "British Columbia", "Alberta", "Manitoba",
+      "Saskatchewan", "Nova Scotia", "New Brunswick", "Newfoundland and Labrador"
+    ],
+    "australia": [
+      "New South Wales", "Victoria", "Queensland", "Western Australia",
+      "South Australia", "Tasmania", "Australian Capital Territory", "Northern Territory"
+    ],
+    "germany": [
+      "Bavaria", "Berlin", "Hamburg", "Hesse", "North Rhine-Westphalia", "Baden-Wurttemberg"
+    ],
+    "france": [
+      "Ile-de-France", "Auvergne-Rhone-Alpes", "Provence-Alpes-Cote d'Azur", "Nouvelle-Aquitaine", "Occitanie"
+    ],
+    "saudi_arabia": [
+      "Riyadh", "Makkah", "Eastern Province", "Madinah", "Asir"
+    ],
+    "japan": [
+      "Tokyo", "Osaka", "Kanagawa", "Aichi", "Fukuoka", "Hokkaido"
+    ]
+  },
+  "CITIES_BY_STATE": {
+    "Maharashtra": ["Mumbai", "Pune", "Nagpur", "Nashik", "Thane", "Aurangabad", "Solapur", "Kolhapur", "Navi Mumbai"],
+    "Karnataka": ["Bengaluru", "Mysuru", "Mangaluru", "Hubballi", "Belagavi", "Kalaburagi"],
+    "Delhi": ["New Delhi", "Central Delhi", "South Delhi", "North Delhi", "Dwarka", "Rohini"],
+    "Gujarat": ["Ahmedabad", "Surat", "Vadodara", "Rajkot", "Gandhinagar", "Bhavnagar", "Jamnagar"],
+    "Tamil Nadu": ["Chennai", "Coimbatore", "Madurai", "Tiruchirappalli", "Salem", "Tiruppur"],
+    "Telangana": ["Hyderabad", "Warangal", "Nizamabad", "Karimnagar", "Khammam"],
+    "Uttar Pradesh": ["Lucknow", "Noida", "Greater Noida", "Ghaziabad", "Kanpur", "Varanasi", "Agra", "Prayagraj", "Meerut"],
+    "Haryana": ["Gurugram", "Faridabad", "Panipat", "Ambala", "Karnal", "Hisar"],
+    "West Bengal": ["Kolkata", "Howrah", "Siliguri", "Durgapur", "Asansol"],
+    "Rajasthan": ["Jaipur", "Udaipur", "Jodhpur", "Kota", "Ajmer", "Bikaner"],
+    "Kerala": ["Kochi", "Thiruvananthapuram", "Kozhikode", "Thrissur", "Kollam"],
+    "Punjab": ["Chandigarh", "Ludhiana", "Amritsar", "Jalandhar", "Patiala", "Mohali"],
+    "Madhya Pradesh": ["Indore", "Bhopal", "Gwalior", "Jabalpur", "Ujjain"],
+    "Bihar": ["Patna", "Gaya", "Bhagalpur", "Muzaffarpur"],
+    "Odisha": ["Bhubaneswar", "Cuttack", "Rourkela", "Puri"],
+    "Andhra Pradesh": ["Visakhapatnam", "Vijayawada", "Guntur", "Tirupati"],
+    "Assam": ["Guwahati", "Silchar", "Dibrugarh", "Jorhat"],
+    "Jharkhand": ["Ranchi", "Jamshedpur", "Dhanbad", "Bokaro"],
+    "Chhattisgarh": ["Raipur", "Bhilai", "Bilaspur"],
+    "Uttarakhand": ["Dehradun", "Haridwar", "Haldwani", "Rishikesh"],
+    "Goa": ["Panaji", "Margao", "Vasco da Gama", "Mapusa"],
+    "Chandigarh": ["Chandigarh"],
+    "California": ["San Francisco", "Los Angeles", "San Diego", "San Jose", "Sacramento"],
+    "New York": ["New York City", "Buffalo", "Rochester", "Albany"],
+    "Texas": ["Austin", "Dallas", "Houston", "San Antonio", "Fort Worth"],
+    "Florida": ["Miami", "Orlando", "Tampa", "Jacksonville"],
+    "England": ["London", "Manchester", "Birmingham", "Leeds", "Bristol"],
+    "Dubai": ["Dubai", "Deira", "Jebel Ali", "Dubai Marina"],
+    "Abu Dhabi": ["Abu Dhabi", "Al Ain"],
+    "Central Region": ["Singapore"],
+    "Ontario": ["Toronto", "Ottawa", "Mississauga", "Waterloo"],
+    "New South Wales": ["Sydney", "Newcastle", "Wollongong"]
+  },
+  "STATE": [
+    "Maharashtra", "Karnataka", "Delhi", "Gujarat", "Tamil Nadu", "Telangana",
+    "Uttar Pradesh", "Haryana", "West Bengal", "Rajasthan", "Kerala", "Punjab",
+    "Madhya Pradesh", "Bihar", "Odisha", "Andhra Pradesh", "Assam", "Jharkhand",
+    "Chhattisgarh", "Uttarakhand", "Goa", "Chandigarh", "California", "Texas",
+    "New York", "England", "Dubai", "Abu Dhabi"
+  ],
+  "CITY": [
+    "Mumbai", "Pune", "Bengaluru", "New Delhi", "Hyderabad", "Chennai",
+    "Ahmedabad", "Surat", "Kolkata", "Jaipur", "Lucknow", "Noida",
+    "Gurugram", "Chandigarh", "Indore", "Kochi", "Nagpur", "London",
+    "New York City", "San Francisco", "Dubai", "Singapore"
+  ],
+  "LOCATION": [
+    "Main Office",
+    "Headquarters (HQ)",
+    "Branch Office",
+    "Conference Room A",
+    "Conference Room B",
+    "Board Room",
+    "Client Office",
+    "Client Site",
+    "Google Meet (Online)",
+    "Jitsi Meet (Online)",
+    "Zoom Meeting",
+    "Microsoft Teams",
+    "Phone / Remote",
+    "Field Visit",
+    "Cafe / Offsite",
+    "Other"
+  ],
+  "ZONE": ["North", "South", "East", "West", "Central", "North-East", "Pan India", "APAC", "EMEA", "AMER"],
+  "CP_CLUSTER": ["Metro Tier 1", "Tier 2 Growth", "Tier 3 Emerging", "Enterprise Key", "Regional Hub"],
+
+  "CURRENCY": [
+    { "label": "Indian Rupee (INR)", "value": "INR", "code": "INR" },
+    { "label": "US Dollar (USD)", "value": "USD", "code": "USD" },
+    { "label": "Euro (EUR)", "value": "EUR", "code": "EUR" },
+    { "label": "British Pound (GBP)", "value": "GBP", "code": "GBP" },
+    { "label": "UAE Dirham (AED)", "value": "AED", "code": "AED" },
+    { "label": "Singapore Dollar (SGD)", "value": "SGD", "code": "SGD" },
+    { "label": "Canadian Dollar (CAD)", "value": "CAD", "code": "CAD" },
+    { "label": "Australian Dollar (AUD)", "value": "AUD", "code": "AUD" },
+    { "label": "Japanese Yen (JPY)", "value": "JPY", "code": "JPY" },
+    { "label": "Swiss Franc (CHF)", "value": "CHF", "code": "CHF" }
+  ],
+
+  "CALL_TYPE": [
+    "Outbound",
+    "Inbound",
+    "Follow-up Call",
+    "Discovery Call",
+    "Demo Call",
+    "Support Call",
+    "Cold Call",
+    "Missed Call"
+  ],
+  "CALL_STATUS": [
+    "Planned",
+    "Completed",
+    "Missed",
+    "Cancelled",
+    "Rescheduled",
+    "No Answer",
+    "Busy",
+    "Voicemail"
+  ],
+  "CALL_OUTCOME": [
+    "Connected - Interested",
+    "Connected - Callback Requested",
+    "Connected - Not Interested",
+    "Demo Scheduled",
+    "Left Voicemail",
+    "No Answer",
+    "Busy",
+    "Completed"
+  ],
+  "CALL_RELATED_TYPE": ["Lead", "Deal", "Contact", "Company", "Task", "Support Ticket"],
+
+  "MEETING_TYPE": [
+    "In-Person",
+    "Video Call",
+    "Phone Call",
+    "Product Demo",
+    "Discovery",
+    "Kickoff",
+    "Review / QBR",
+    "Negotiation",
+    "Site Visit"
+  ],
+  "MEETING_STATUS": [
+    "Scheduled",
+    "Planned",
+    "Confirmed",
+    "In Progress",
+    "Completed",
+    "Rescheduled",
+    "Cancelled",
+    "No Show"
+  ],
+  "MEETING_DURATION": ["15", "30", "45", "60", "90", "120"],
+
+  "TASK_PRIORITY": ["Urgent", "High", "Medium", "Low"],
+  "TASK_STATUS": [
+    "Not Started",
+    "Pending",
+    "In Progress",
+    "Waiting on Someone",
+    "Deferred",
+    "Completed",
+    "Cancelled"
+  ],
+
+  "LEAD_SOURCE": [
+    "Website",
+    "LinkedIn",
+    "Google Ads",
+    "Referral",
+    "Cold Call",
+    "Email Campaign",
+    "Trade Show / Event",
+    "Partner",
+    "WhatsApp",
+    "Advertisement",
+    "Walk-In",
+    "Other"
+  ],
+  "LEAD_STATUS": [
+    "New",
+    "Not Contacted",
+    "Contacted",
+    "Qualified",
+    "In Review",
+    "Not Responding",
+    "Converted",
+    "Potential Dealer",
+    "Junk",
+    "Lost"
+  ],
+  "EMAIL_OPT_OUT": ["No", "Yes"],
+  "GENDER": ["Male", "Female", "Other", "Prefer not to say"],
+  "REQUEST_TYPE": ["Product Demo", "Pricing Quote", "Consultation", "Support", "Partnership", "General Inquiry"],
+  "QUALIFICATION_STATUS": ["Pending Review", "MQL (Marketing Qualified)", "SQL (Sales Qualified)", "Disqualified", "Approved"],
+
+  "INDUSTRY": [
+    "Information Technology",
+    "Software & SaaS",
+    "Manufacturing",
+    "Retail & E-Commerce",
+    "Healthcare & Pharma",
+    "Finance & Banking",
+    "Logistics & Supply Chain",
+    "Education & EdTech",
+    "Real Estate & Construction",
+    "Telecommunications",
+    "Automotive",
+    "Hospitality & Travel",
+    "Media & Entertainment",
+    "FMCG",
+    "Energy & Utilities",
+    "Consulting & Services",
+    "Other"
+  ],
+  "COMPANY_TYPE": [
+    "Enterprise",
+    "Mid-Market",
+    "SMB",
+    "Startup",
+    "Distributor / Dealer",
+    "Partner",
+    "Government / PSU",
+    "Individual / Proprietor"
+  ],
+  "COMPANY_STATUS": ["Active", "Prospect", "Onboarding", "Inactive", "Suspended"],
+  "NO_OF_EMPLOYEES": ["1 - 10", "11 - 50", "51 - 200", "201 - 500", "501 - 1000", "1000+"],
+
+  "CUSTOMER_TYPE": ["Direct", "Indirect", "Enterprise", "Retail", "Partner", "Distributor"],
+  "CUSTOMER_STATE": ["Active", "Prospect", "At Risk", "Inactive", "Churned"],
+  "PRIMARY_IDENTIFIER": ["Email", "Mobile", "Phone", "Customer ID", "GSTIN"],
+  "PREFERRED_CHANNEL": ["Email", "WhatsApp", "Phone", "SMS", "In-Person"],
+  "FAMILY_ROLE": ["Primary", "Spouse", "Child", "Parent", "Dependent", "Member"],
+  "LOYALTY_TIER": ["Bronze", "Silver", "Gold", "Platinum", "VIP"],
+  "TIER_NAME_": ["Bronze", "Silver", "Gold", "Platinum", "Diamond"],
+
+  "DEAL_STAGE": [
+    "Lead gen by Pre-Sales",
+    "Site assessment",
+    "Proposal Submitted",
+    "Under Negotiation",
+    "PO received",
+    "Implementation done",
+    "Implementation signoff",
+    "Prospecting",
+    "Qualification",
+    "Proposal Sent",
+    "Negotiation",
+    "Won",
+    "Lost",
+    "Closed Won",
+    "Closed Lost"
+  ],
+  "DEAL_TYPE": ["New Business", "Existing Business", "Renewal", "Upsell", "Cross-Sell", "Upgrade"],
+  "LEAD_SCALE": ["Not Entered", "Straight Fit", "Minor Customization", "Major Customization", "Not Fit"],
+  "OPPORTUNITY_FROM": ["Lead", "Contact", "Company", "Dealer", "Partner", "Campaign", "Direct"],
+  "OPPORTUNITY_TYPE": ["Sales", "Maintenance", "AMC", "Implementation", "Subscription", "Consulting"],
+  "PIPELINE": ["Key Account", "Standard", "Partner", "Enterprise", "Retail"],
+  "DOC_STATUS": ["Draft", "Submitted for Approval", "Approved", "Communicated", "Rejected"],
+  "SO_STAGE": ["Draft", "Approval", "Approve", "Booked"],
+  "QUOTE_STAGE": ["Draft", "Delivered", "On Hold", "Confirmed", "Closed Won", "Closed Lost"],
+  "INCOTERM": ["EXW", "FOB", "CIF", "CIP", "DAP", "DDP", "FCA"],
+
+  "SO_STATUS": ["Draft", "Sent for Approval", "Approved", "Rejected", "Cancelled"],
+  "SO_SEGMENT1": ["Logistics", "Manufacturing", "Retail", "Healthcare", "Enterprise", "Technology"],
+  "SO_SEGMENT2": ["Motor Manufacturer", "FMCG", "Pharma", "Auto", "SaaS", "General Trade"],
+  "PAYMENT_TERMS": ["None", "Immediate", "Net 15", "Net 30", "Net 45", "Net 60", "Net 90", "Advance 100%"],
+  "PAYMENT_MODE": ["Bank Transfer", "NEFT / RTGS", "UPI", "Cheque", "Credit Card", "Debit Card", "Cash", "Online"],
+  "COLLECTION_TYPE": ["Advance", "Against Delivery", "Milestone Based", "Credit", "Auto-Debit"],
+  "DISCOUNT_SCHEME": ["None", "Volume Tier", "Flat %", "Early Payment", "Seasonal", "Partner Rebate"],
+  "TAX_CONFIGURATION": ["GST Standard (18%)", "GST Reduced (12%)", "GST Essential (5%)", "Zero Rated / Export", "IGST", "CGST + SGST"],
+  "BILLING_CYCLE": ["One-Time", "Monthly", "Quarterly", "Half-Yearly", "Annual"],
+  "SO_SCOPE": ["-None-", "Full", "Partial", "AMC", "SIM", "Supply & Installation"],
+  "FREIGHT_BY": ["-None-", "Air", "Sea", "Road", "Courier", "Self Pickup"],
+  "TYPE_OF_INVOICING": ["-None-", "Monthly", "Milestone", "One-Time", "Pro-Rata"],
+  "NEW_PO_TYPE": ["None", "New", "Renewal", "Extension", "Amendment"],
+  "TYPE_OF_SALE": ["-None-", "New", "Renewal", "Upgrade", "Replacement"],
+  "ORDER_CHANNEL": ["POS", "Web", "App", "WhatsApp", "Phone", "Field Sales"],
+  "FULFILLMENT_TYPE": ["Delivery", "Pickup", "Dark Store", "Click & Collect", "Drop Ship"],
+  "PAYMENT_STATUS": ["Paid", "Pending", "COD", "Partially Paid", "Overdue", "Refunded"],
+  "SHIPMENT_STATUS": ["Pending", "Packed", "Shipped", "Out for Delivery", "Delivered", "Returned"],
+  "IS_IMPLEMENTATION": ["-None-", "Yes", "No"],
+
+  "PRODUCT_STATUS": ["Active", "Draft", "Inactive", "Out of Stock", "Discontinued"],
+  "PRODUCT_TYPE": ["Physical Product", "Software / SaaS", "Service", "Bundle", "Subscription", "Consumable"],
+  "ITEM_CLASSIFICATION": ["Finished Good", "Raw Material", "Subassembly", "Traded Item", "Spare Part", "Service Item"],
+  "UOM": ["PCS", "KG", "LTR", "MTR", "BOX", "CARTON", "DOZEN", "PAIR", "SET", "PACK", "BAG", "UNIT"],
+  "PRICE_TYPE": ["Fixed", "Tiered", "Volume Discount", "Dynamic", "Subscription", "Custom Quote"],
+  "FEATURE_TYPE": ["Core", "Add-On", "Premium", "Enterprise", "Compliance"],
+  "DEPLOYMENT_TYPE": ["Cloud SaaS", "On-Premise", "Hybrid", "Mobile App", "API Only"],
+  "RELATIONSHIP_TYPE": ["Cross-Sell", "Up-Sell", "Accessory", "Spare Part", "Substitute", "Prerequisite"],
+  "TAG_TYPE": ["Category", "Season", "Collection", "Brand", "Promotion", "Bestseller"],
+  "DISCOUNT_TYPE": ["Percentage (%)", "Flat Amount", "BOGO", "Slab Discount", "Cashback"],
+  "TENANT_TYPE": ["Single Tenant", "Multi-Tenant", "Dedicated Cloud", "Hybrid"],
+
+  "PRIORITY": ["Urgent", "High", "Medium", "Low"],
+  "YES_NO": ["No", "Yes"],
+  "RETURN_TYPE": ["Full Return", "Partial Return", "Exchange", "Warranty Replacement"],
+  "RETURN_CATEGORY": ["Product", "Damaged in Transit", "Warranty Claim", "Quality Issue", "Mismatch"],
+  "RETURN_REASON": ["Defective", "Wrong Item Shipped", "Damaged Packaging", "Size / Spec Issue", "Expired", "Customer Cancelled"],
+  "RETURN_STATUS": ["Draft", "Open", "Requested", "Submitted", "Under Review", "Approved", "Picked Up", "Rejected", "Completed", "Refunded"],
+  "RESOLUTION_TYPE": ["Credit Note", "Replacement", "Refund", "Repair", "Store Credit"],
+  "REFUND_MODE": ["Bank Transfer", "Original Payment Method", "UPI", "Credit Note", "Wallet"],
+
+  "COMPLAINT_CATEGORY": ["Billing", "Product Defect", "Delivery Delay", "Service Quality", "Technical Support", "Refund / Return", "Other"],
+  "COMPLAINT_PRIORITY": ["High", "Medium", "Low"],
+  "COMPLAINT_STATUS": ["Open", "Assigned", "Escalated", "Resolved", "Closed"],
+
+  "CAMPAIGN_TYPE": ["Email", "WhatsApp", "Social Media", "Google Ads", "Webinar / Event", "SMS", "Telemarketing", "Multi-Channel"],
+  "CAMPAIGN_STATUS": ["Planned", "Active", "Paused", "Completed", "Cancelled", "Draft"],
+  "TRIGGER_TYPE": ["Manual", "Scheduled", "Lead Created", "Tag Added", "Stage Changed", "Form Submitted"],
+  "CHANNEL": ["Email", "WhatsApp", "SMS", "Web", "Phone", "Social", "POS"],
+
+  "PARTNER_TYPE": ["Reseller", "System Integrator", "Franchisee", "Distributor", "Affiliate", "Technology Partner"],
+  "PARTNER_STATUS": ["Active", "Pending Approval", "Onboarding", "Inactive", "Suspended"],
+  "BUSINESS_FUNCTION": ["Sales & Distribution", "Implementation", "After-Sales Service", "Logistics", "Marketing"],
+  "NOTIFICATION_PREFERENCE": ["Email", "WhatsApp", "SMS", "Both Email & WhatsApp", "None"],
+  "COMMISSION_TYPE": ["Percentage (%)", "Flat Per Deal", "Tiered Slab", "Revenue Share"],
+
+  "STORE_TYPE": ["Flagship Store", "Franchise Store", "Exclusive Brand Outlet", "Distributor Hub", "Warehouse", "Kiosk"],
+  "FULFILLMENT_CAPABILITY": ["Full Delivery & Pickup", "Delivery Only", "Pickup Only", "Same-Day Express", "Dark Store"],
+  "ONLINE_STORE": ["Yes", "No", "In Integration"],
+  "BUSINESS_CATEGORY": ["Retail", "Wholesale", "Distribution", "Service Center", "Omnichannel"],
+  "BUSINESS_CONSTITUTION": ["Private Limited", "LLP", "Partnership", "Proprietorship", "Public Limited", "HUF"],
+  "DEALER_CATEGORY": ["Platinum Dealer", "Gold Dealer", "Silver Dealer", "Authorized Dealer", "Regional Distributor"],
+  "DEALER_STATUS": ["Active", "Pending", "On Hold", "Inactive"],
+
+  "HTTP_METHOD": ["GET", "POST", "PUT", "PATCH", "DELETE"],
+  "AUTH_TYPE": ["None", "Bearer Token", "API Key", "Basic Auth", "OAuth 2.0", "HMAC"],
+
+  "EMAIL_SEQ_STATUS": ["Draft", "Active", "Paused", "Completed", "Archived"],
+  "EMAIL_SEQ_TRIGGER": ["Manual Enroll", "New Lead", "Form Submission", "Tag Added", "Deal Stage Change"],
+  "EMAIL_EMAIL_TRIGGER": ["Immediate", "After Delay", "On Previous Open", "On Link Click", "No Reply"],
+  "EMAIL_CONTACT_STATUS": ["Active", "Replied", "Bounced", "Unsubscribed", "Completed"],
+  "EMAIL_RUN_STATUS": ["Scheduled", "Running", "Completed", "Paused", "Failed"],
+
+  "WA_GROUP_STATUS": ["Active", "Inactive", "Archived", "Muted"],
+  "WA_GROUP_TYPE": ["Customer Group", "Dealer Channel", "Support Desk", "VIP Broadcast", "Internal Ops"],
+  "WA_DEAL_STAGE": ["New Inquiry", "Qualified", "Quote Shared", "Negotiation", "Closed Won", "Closed Lost"],
+  "WA_REGION": ["North", "South", "East", "West", "Central", "Global"],
+  "WA_MSG_CATEGORY": ["Sales Inquiry", "Order Update", "Support Request", "Payment Reminder", "Complaint", "Follow-up"],
+  "WA_PRIORITY": ["Urgent", "High", "Medium", "Low"],
+  "WA_RESP_STATUS": ["Open", "Replied", "Pending Customer", "Escalated", "Closed"],
+  "WA_TASK_PRIORITY": ["Urgent", "High", "Medium", "Low"],
+  "WA_TASK_STATUS": ["Pending", "In Progress", "Completed", "Cancelled"],
+  "WA_INSIGHT_TYPE": ["Buying Signal", "Churn Risk", "Escalation", "Upsell Opportunity", "Feedback"],
+  "WA_RISK_LEVEL": ["Low", "Medium", "High", "Critical"],
+  "WA_SENTIMENT": ["Positive", "Neutral", "Negative", "Urgent"],
+  "WA_SEQ_STATUS": ["Draft", "Active", "Paused", "Completed"],
+  "WA_SEQ_TRIGGER": ["Keyword Match", "New Message", "Idle Lead", "Order Placed", "Manual"]
+}

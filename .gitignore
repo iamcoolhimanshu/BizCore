@@ -1,0 +1,91 @@
+# ==============================================================================
+# BizCore – Centralized Business Platform (.gitignore)
+# ==============================================================================
+
+# --- Environment & Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# --- Node / Frontend ---
+node_modules/
+.pnpm-store/
+dist/
+dist-ssr/
+build/
+coverage/
+.vite/
+.cache/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Java / Spring Boot / Maven ---
+target/
+out/
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+local.properties
+
+# --- Logs & Runtime Data ---
+logs/
+*.log
+*.log.*
+tmp/
+*.tmp
+*.bak
+*.swp
+uploads/
+backend/uploads/
+backend/src/main/resources/uploads/
+**/*.apk
+**/*.aab
+
+# --- IDEs & Editors ---
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/*
+!.vscode/extensions.json
+.metadata
+.classpath
+.project
+.settings/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- OS Generated ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
