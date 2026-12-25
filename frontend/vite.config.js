@@ -5,7 +5,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "");
 
   // Local backend: 9393, Server backend: 30177
-  const defaultLocalTarget = "http://localhost:9393";
+  const defaultLocalTarget = "http://localhost:8000";
   const defaultServerTarget = "http://157.66.191.31:30177";
 
   const getProxyTarget = (req) => {

@@ -4,7 +4,7 @@ const configs = {
   local: {
     production: false,
     appName: "BizCore",
-    backendUrl: "http://localhost:9393",
+    backendUrl: "http://localhost:8000",
     backport: "9393",
     publicBaseUrl: "",
     frontendUrl: "http://localhost:2003",
